@@ -351,6 +351,9 @@ What agents need to be useful in production.
 - [Zep](https://github.com/getzep/zep) - Long-term memory management for agents with semantic search and summarization.
   - **Strengths:** sub-200ms context assembly; temporal knowledge graphs; multi-language SDKs; SOC2/HIPAA.
   - **Caveats:** WIP status; Community Edition deprecated; cloud-vendor dependency; documentation gaps.
+- [grite](https://github.com/neul-labs/grite) - Git-backed issue tracker with CRDT merging, designed for AI coding agents. Issues live as an append-only event log in `refs/grite/wal` and sync via `git push`/`fetch`.
+  - **Strengths:** CRDT-based conflict-free merging; offline-first; works in git worktrees; stable `--json` output; `AGENTS.md` and Claude Code skill auto-generation.
+  - **Caveats:** pre-1.0 (currently 0.5.x); not yet an MCP server.
 
 ### Vector Databases
 
